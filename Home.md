@@ -1,1 +1,2 @@
 Welcome to the it-garnet wiki!
+![pexels-eberhard-grossgasteiger-2088170](https://github.com/Kdaugherty1/it-garnet/assets/145708928/1a4fe64e-6fd6-48f9-ab09-8af25725ec00)
